@@ -1,0 +1,20 @@
+﻿@model WebApplication1.Models.DaneRejestracja
+
+@{
+    ViewData["Title"] = "Form";
+}
+
+<h1>Form</h1>
+@using (Html.BeginForm("Form", "Rejestracja", FormMethod.Post))
+{
+    @Html.ValidationSummary(false, "", new { @class = "text-danger" })
+    <p>Twoje imie: @Html.TextBoxFor(a => a.Imie)</p>
+    <p>Twoje nazwisko: @Html.TextBoxFor(a => a.Nazwisko)</p>
+    <p>Twoje email: @Html.TextBoxFor(a => a.Email)</p>
+    <p>Hasło: @Html.PasswordFor(a => a.Haslo)</p>
+    <p>Powtórz hasło: @Html.PasswordFor(a => a.Haslo2)</p>
+    <p>Twój telefon: @Html.EditorFor(a => a.Telefon)</p>
+    <p>Twój wiek: @Html.EditorFor(a => a.Wiek)</p>
+    <p>Wybierz miasto: @Html.DropDownListFor(a => a.Miasto, Html.GetEnumSelectList<DaneRejestracja.Miasta>())</p>
+    <input type="reset" value="Wyczyść" /> <input type="submit" />
+}

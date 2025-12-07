@@ -1,0 +1,15 @@
+﻿
+@{
+    ViewData["Title"] = "About";
+    ViewData["Nazwa"] = "ASP.NET";
+}
+
+<h1>About</h1>
+@ViewBag.powitanie @ViewBag.Name jest @ViewBag.godzina godzina
+<p>@(DateTime.Now - TimeSpan.FromDays(7))</p>
+
+@{
+    var done = true;
+    <p>to jest @done</p>
+    <text>@DateTime.Now</text>
+}

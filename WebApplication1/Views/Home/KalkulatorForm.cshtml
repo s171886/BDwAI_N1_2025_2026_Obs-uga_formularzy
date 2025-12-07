@@ -1,0 +1,18 @@
+﻿@model WebApplication1.Models.Kalkulator
+@{
+    ViewData["Title"] = "KalkulatorForm";
+}
+
+<h1>KalkulatorForm</h1>
+<form action="Wynik" method="post">
+    Liczba 1: <input type="number" asp-for="Liczba1" /><br/>
+    Liczba 2: <input type="number" asp-for="Liczba2"/><br/>
+    Znak: 
+    <select asp-for="Znak">
+        <option value="dod">Suma</option>
+        <option value="ode">Różnica</option>
+        <option value="mno">Iloczyn</option>
+        <option value="dzi">Iloraz</option>
+    </select>
+    <input type="submit"/>
+</form>

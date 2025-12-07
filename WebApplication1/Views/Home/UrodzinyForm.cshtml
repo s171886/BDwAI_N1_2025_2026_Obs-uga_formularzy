@@ -1,0 +1,13 @@
+﻿@model WebApplication1.Models.Urodziny
+
+@{
+    ViewData["Title"] = "UrodzinyForm";
+}
+
+<h1>UrodzinyForm</h1>
+<form action="Urodziny" method="post">
+    Imie <input type="text" asp-for="Imie" /> <br />
+    Nazwisko <input type="text" asp-for="Nazwisko" /> <br />
+    Rok urodzenia <input type="number" asp-for="Rok" /> <br />
+    <input type="submit" />
+</form>

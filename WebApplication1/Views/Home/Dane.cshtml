@@ -1,0 +1,11 @@
+﻿
+@{
+    ViewData["Title"] = "Dane";
+}
+
+<h1>Dane</h1>
+@foreach ( Dane d in Model)
+{
+    <p>@d.Imie @d.Nazwisko</p>
+}
+

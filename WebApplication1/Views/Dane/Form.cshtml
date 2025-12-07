@@ -1,0 +1,42 @@
+﻿@model WebApplication1.Models.Dane2
+
+@{
+    ViewData["Title"] = "Form";
+}
+
+<h1>Form</h1>
+@using (Html.BeginForm("Form", "Dane", FormMethod.Post))
+{
+    @Html.ValidationSummary(false, "", new { @class = "text-danger" })
+    <p>Twoje imie: @Html.TextBoxFor(a => a.Imie)</p>
+    <p>Twoje email: @Html.TextBoxFor(a => a.Email)</p>
+    <p>Temat: @Html.TextBoxFor(a => a.Temat)</p>
+    <p>Treść: @Html.TextAreaFor(a => a.Tresc)</p>
+    <input type="submit" />
+}
+
+
+<!--
+<form action="Form" method="post">
+    <div asp-validation-summary="All"></div>
+    <div>
+        <label asp-for="Imie" >Twoje imie</label>
+        <input asp-for="Imie" />
+    </div>
+    <div>
+        <label asp-for="Email" >Twoje email</label>
+        <input asp-for="Email" />
+    </div>
+    <div>
+        <label asp-for="Temat" >Temat</label>
+        <input asp-for="Temat" />
+    </div>
+    <div>
+        <label asp-for="Tresc" >Tresc</label>
+        <textarea asp-for="Tresc"> </textarea>
+    </div>
+    <div>
+        <input type="submit" /> 
+    </div>
+</form>
+-->
